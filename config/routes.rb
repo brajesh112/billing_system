@@ -1,8 +1,4 @@
 Rails.application.routes.draw do
-  get "customers/show"
-  get "purchases/show"
-  get "billings/new"
-  get "billings/create"
   get "up" => "rails/health#show", as: :rails_health_check
 
   root "billings#new"
